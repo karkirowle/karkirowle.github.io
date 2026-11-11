@@ -86,6 +86,11 @@ National (Local) Conferences
 2. <u>Halpern, B. M (O)</u> XPPG-PCA: Reference-based speech severity evaluation using principal components. CREST Coaugmentation Symposium. Nagoya, Japan; 2025.
 <span style="color:blue"><b>[SYMPOSIUM WEBPAGE](https://crest-coaugmentation.com)</b></span>
 
+Oral presentations
+======
+1. <u>Halpern, B. M. (O)</u> Automated Pathological Speech Assessment with a focus on Large Language Models. APSIPA 2026 Winter School - Trustworthy Speech Foundation Models and LLM-Augmented Modeling for Pathological Speech; 2026-11-09.
+<span style="color:blue"><b>[SLIDES](https://karkirowle.github.io/files/halpern2026_apsipa_winter_school_slides.pdf)</b></span>
+
 Preprints 
 ======
 <u>Halpern, B. M.</u>, Tienkamp, T., Abur, D., Toda, T. (2026). Towards explainable reference-free speech intelligibility evaluation of people with pathological speech.
