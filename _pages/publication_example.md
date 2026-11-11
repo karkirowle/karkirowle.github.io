@@ -102,10 +102,10 @@ Halpern, B. M., Rebernik, T., Tienkamp, T., van Son, R., van den Brekel, M., Wie
 
 Grants
 ======
+1.	Investigator (研究分担者) of 信頼性と制御性を備えた音声メディア生成技術の構築および国際的研究活動の展開 (Development of Reliable and Controllable Speech Media Generation Technology and Expansion of International Research Activities), 日本学術振興会 科学研究費助成事業 基盤研究(A) (JSPS KAKENHI Grant-in-Aid for Scientific Research (A)), 2026年4月 - 2030年3月. 戸田 智基, HUANG WENCHIN, <u>HALPERN BENCEMARK</u>
 2.	Principal Investigator of “I don’t sound like myself”: Creating voice conversion-based speech technology for
 Healthcare, Nederlandse Organisatie voor Wetenschappelijk Onderzoek (Dutch Research Council
 Organisation), 2024-2026, 150,000 EUR (26,000,000 円)
-2.	Investigator (研究分担者) of 信頼性と制御性を備えた音声メディア生成技術の構築および国際的研究活動の展開 (Development of Reliable and Controllable Speech Media Generation Technology and Expansion of International Research Activities), 日本学術振興会 科学研究費助成事業 基盤研究(A) (JSPS KAKENHI Grant-in-Aid for Scientific Research (A)), 2026年4月 - 2030年3月. 戸田 智基, HUANG WENCHIN, <u>HALPERN BENCEMARK</u>
 
 
 
