@@ -10,7 +10,7 @@ author_profile: true
 Journal papers
 ======
 1. <u>Halpern, B.M.,</u> Huang, W-C., Violeta L.P., Toda, T. Severity-Controllable Pathological Text-to-Speech Synthesis for Clinical Applications.  IEEE Transactions on Neural Systems and Rehabilitation Engineering. 2026;34:573-582
-2. <u>Halpern, B. M.</u>, Tienkamp, T. B., Rebernik, T., Son, R. J. J. H. van, Visscher, S. A. H. J. de, Witjes, M. J. H., Abur, D., Toda, T. XPPG-PCA: Reference-free Automatic Speech Severity Evaluation with Principal Components. IEEE Journal of Selected Topics in Signal Processing. 2025;1–14.
+2. <u>Halpern, B. M.</u>, Tienkamp, T. B., Rebernik, T., Son, R. J. J. H. van, Visscher, S. A. H. J. de, Witjes, M. J. H., Abur, D., Toda, T. XPPG-PCA: Reference-free Automatic Speech Severity Evaluation with Principal Components. IEEE Journal of Selected Topics in Signal Processing. 2025;19(5):783–95.
 <span style="color:blue"><b>[Pre-print](https://arxiv.org/pdf/2510.00657)</b></span>
 3. Tienkamp, T. B., Rebernik, T., <u>Halpern, B. M.</u>, van Son, R. J. J. H., Wieling, M., Witjes, M. J. H., de Visscher, S. A. H. J., Abur, D. Associations Between Acoustic, Kinematic, Self-Reported, and Perceptual Measures of Speech in Individuals Surgically Treated for Oral Cancer. Journal of Speech, Language, and Hearing Research. 2025-7-8;68(7):3069–89.
 4. Feng, S., <u>Halpern, B. M.</u>, Kudina, O., Scharenborg, O. Towards inclusive automatic speech recognition. Computer Speech & Language. 2024-3-1;84:101567. (Pre-print is called Quantifying bias in Automatic Speech Recognition)
@@ -31,7 +31,7 @@ Conference proceedings (oral)
 Please note that Interspeech there is no difference in prestige, and quality between oral and poster presentations, however I separate it as this is often asked for.
 All of the below are peer-reviewed publications.
 
-1. Folkertsma, H. (O), Tienkamp, T., de Visscher, S., Witjes, M., van Son, R., Guo, J., <u>Halpern, B. M.</u> Improving Automatic Speech Recognition for Speakers Treated for Oral Cancer using Data Augmentation and LLM Error Correction. 2026 48th Annual International Conference of the IEEE Engineering in Medicine & Biology Society (EMBC). Toronto, Canada; 2026. p. 627–31.
+1. Folkertsma, H. (O), Tienkamp, T., de Visscher, S., Witjes, M., van Son, R., Guo, J., <u>Halpern, B. M.</u> Improving Automatic Speech Recognition for Speakers Treated for Oral Cancer using Data Augmentation and LLM Error Correction. 2026 48th Annual International Conference of the IEEE Engineering in Medicine & Biology Society (EMBC). Toronto, Canada; 2026. p. 625–31.
 <span style="color:blue"><b>[Pre-print](https://arxiv.org/pdf/2605.15854)</b></span>
 2. <u>Halpern, B. M. (O)</u>, Tienkamp, T., Rebernik, T., Van Son, R. J. J. H., Wieling, M., Abur, D., Toda, T. Relationship between objective and subjective perceptual measures of speech in individuals with head and neck cancer. Interspeech 2025. ISCA; 2025. p. 3733–7.
 <span style="color:blue"><b>[Pre-print](https://arxiv.org/pdf/2507.21426.pdf)</b></span>
@@ -56,7 +56,9 @@ All of the below are peer-reviewed publications.
 
 Conference proceedings (poster)
 ====
-1. <u>Halpern, B. M. (O)</u>, Tienkamp, T., Abur, D., Toda, T. Prototype App for Automatic Speech Intelligibility Estimation. 2026 ASHA Convention (American Speech-Language-Hearing Association). Indianapolis, United States; 2026. (To be presented)
+1. <u>Halpern, B. M.</u>, Tienkamp, T., Abur, D., Toda, T. PathBench: Speech Intelligibility Benchmark for Automatic Pathological Speech Assessment. Interspeech 2026. ISCA; 2026. p. 7526–31.
+<span style="color:blue"><b>[Paper](https://doi.org/10.21437/Interspeech.2026-946)</b></span>
+1. <u>Halpern, B. M. (O)</u>, Tienkamp, T., Abur, D., Toda, T. Prototype App for Automatic Speech Intelligibility Estimation. 2026 ASHA Convention (American Speech-Language-Hearing Association). Indianapolis, United States; 2026.
 <span style="color:blue"><b>[ABSTRACT](https://karkirowle.github.io/files/halpern2026_asha_abstract.pdf)</b></span>
 2. Tienkamp, T. (O), Rebernik, T., <u>Halpern, B. M.</u>, van Son, R., Wieling, M., Witjes, M., de Visscher, S., Abur, D. Associations between acoustic, kinematic, self-reported and perceptual based measures of speech in individuals surgically treated for oral cancer: 2024 Motor Speech Conference. San Diego, United States; 2024.
 <span style="color:blue"><b>[Poster](https://karkirowle.github.io/images/posters/associations_poster_madonna.pdf)</b></span>
@@ -81,6 +83,7 @@ Conference proceedings (poster)
 
 National (Local) Conferences
 ======
+1. <u>Halpern, B. M.</u> 言語聴覚療法を支援する日本語発話明瞭度の自動評価. 第1回 医歯薬生命系 若手研究者交流会; 2026-12-09.
 1. <u>Halpern, B. M. (O)</u>, Toda, T. 発話障害者の自発音声を対象とした非参照型明瞭度予測. 日本音響学会秋季研究発表会; 2026. p. 1173–4.
 <span style="color:blue"><b>[PDF](https://karkirowle.github.io/files/halpern2026_asj_autumn.pdf)</b></span>
 2. <u>Halpern, B. M (O)</u> XPPG-PCA: Reference-based speech severity evaluation using principal components. CREST Coaugmentation Symposium. Nagoya, Japan; 2025.
@@ -88,7 +91,8 @@ National (Local) Conferences
 
 Oral presentations
 ======
-1. <u>Halpern, B. M. (O)</u> Automated Pathological Speech Assessment with a focus on Large Language Models. APSIPA 2026 Winter School - Trustworthy Speech Foundation Models and LLM-Augmented Modeling for Pathological Speech; 2026-11-09.
+1. Noth, E., Roberts, L., <u>Halpern, B. M.</u> OneVoice-MSD Panel Discussion (invited). IEEE Spoken Language Technology Workshop (SLT) 2026; 2026-12-15.
+1. <u>Halpern, B. M. (O)</u> Automated Pathological Speech Assessment with a focus on Large Language Models (invited). APSIPA 2026 Winter School - Trustworthy Speech Foundation Models and LLM-Augmented Modeling for Pathological Speech; 2026-11-09.
 <span style="color:blue"><b>[SLIDES](https://karkirowle.github.io/files/halpern2026_apsipa_winter_school_slides.pdf)</b></span>
 
 Preprints 
@@ -102,7 +106,7 @@ Halpern, B. M., Rebernik, T., Tienkamp, T., van Son, R., van den Brekel, M., Wie
 
 Grants
 ======
-1.	Investigator (研究分担者) of 信頼性と制御性を備えた音声メディア生成技術の構築および国際的研究活動の展開 (Development of Reliable and Controllable Speech Media Generation Technology and Expansion of International Research Activities), 日本学術振興会 科学研究費助成事業 基盤研究(A) (JSPS KAKENHI Grant-in-Aid for Scientific Research (A)), 2026年4月 - 2030年3月. 戸田 智基, HUANG WENCHIN, <u>HALPERN BENCEMARK</u>
+1.	Investigator (研究分担者) of 信頼性と制御性を備えた音声メディア生成技術の構築および国際的研究活動の展開 (Development of Reliable and Controllable Speech Media Generation Technology and Expansion of International Research Activities), 日本学術振興会 科学研究費助成事業 基盤研究(A) (JSPS KAKENHI Grant-in-Aid for Scientific Research (A)), 2026年4月 - 2030年3月, 課題番号 26H02530. 戸田 智基, HUANG WENCHIN, <u>HALPERN BENCEMARK</u>
 2.	Principal Investigator of “I don’t sound like myself”: Creating voice conversion-based speech technology for
 Healthcare, Nederlandse Organisatie voor Wetenschappelijk Onderzoek (Dutch Research Council
 Organisation), 2024-2026, 150,000 EUR (26,000,000 円)
