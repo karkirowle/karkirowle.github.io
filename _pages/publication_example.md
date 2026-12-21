@@ -31,6 +31,8 @@ Conference proceedings (oral)
 Please note that Interspeech there is no difference in prestige, and quality between oral and poster presentations, however I separate it as this is often asked for.
 All of the below are peer-reviewed publications.
 
+1. <u>Halpern, B. M. (O)</u>, Tienkamp, T., Abur, D., Toda, T. PathBench: Speech Intelligibility Benchmark for Automatic Pathological Speech Assessment. Interspeech 2026. ISCA; 2026. p. 7526–31.
+<span style="color:blue"><b>[Paper](https://doi.org/10.21437/Interspeech.2026-946)</b></span>
 1. Folkertsma, H. (O), Tienkamp, T., de Visscher, S., Witjes, M., van Son, R., Guo, J., <u>Halpern, B. M.</u> Improving Automatic Speech Recognition for Speakers Treated for Oral Cancer using Data Augmentation and LLM Error Correction. 2026 48th Annual International Conference of the IEEE Engineering in Medicine & Biology Society (EMBC). Toronto, Canada; 2026. p. 625–31.
 <span style="color:blue"><b>[Pre-print](https://arxiv.org/pdf/2605.15854)</b></span>
 2. <u>Halpern, B. M. (O)</u>, Tienkamp, T., Rebernik, T., Van Son, R. J. J. H., Wieling, M., Abur, D., Toda, T. Relationship between objective and subjective perceptual measures of speech in individuals with head and neck cancer. Interspeech 2025. ISCA; 2025. p. 3733–7.
@@ -56,8 +58,6 @@ All of the below are peer-reviewed publications.
 
 Conference proceedings (poster)
 ====
-1. <u>Halpern, B. M.</u>, Tienkamp, T., Abur, D., Toda, T. PathBench: Speech Intelligibility Benchmark for Automatic Pathological Speech Assessment. Interspeech 2026. ISCA; 2026. p. 7526–31.
-<span style="color:blue"><b>[Paper](https://doi.org/10.21437/Interspeech.2026-946)</b></span>
 1. <u>Halpern, B. M. (O)</u>, Tienkamp, T., Abur, D., Toda, T. Prototype App for Automatic Speech Intelligibility Estimation. 2026 ASHA Convention (American Speech-Language-Hearing Association). Indianapolis, United States; 2026.
 <span style="color:blue"><b>[ABSTRACT](https://karkirowle.github.io/files/halpern2026_asha_abstract.pdf)</b></span>
 2. Tienkamp, T. (O), Rebernik, T., <u>Halpern, B. M.</u>, van Son, R., Wieling, M., Witjes, M., de Visscher, S., Abur, D. Associations between acoustic, kinematic, self-reported and perceptual based measures of speech in individuals surgically treated for oral cancer: 2024 Motor Speech Conference. San Diego, United States; 2024.
